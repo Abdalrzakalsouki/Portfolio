@@ -52,3 +52,8 @@
   height: 0;
   transition: opacity 0.3s ease-in-out, height 0.3s ease-in-out;
 }
+
+.toggleBtn ul li { background-color: #20201f; }
+.toggleBtn ul { border: 1px solid #00ffff; }
+.toggleBtn ul.hide { border: 0; }
+.toggleBtn ul li:hover { background-color: #ffffff; }

@@ -6,15 +6,15 @@ import { useRef } from "react";
 import useAnimation from "../useAnimation";
 const Contact = () => {
   const key = import.meta.env.VITE_FORM_ENDPOINT;
-  const [state, handleBackedSubmition] = useForm(`${key}`);
+  const [, send] = useForm(`${key}`);
   const sectionRef = useRef<HTMLDivElement>(null);
   useAnimation(sectionRef);
   const validationSchema = Yup.object().shape({
     name: Yup.string()
       .nullable()
       .matches(
-        /^[a-zA-Z\s]*$/,
-        "Invalid name. Only letters and spaces are allowed"
+        /^[\p{L}\p{M}\s'.-]*$/u,
+        "Please use letters only"
       ),
     email: Yup.string()
       .email("Invalid email address")
@@ -27,17 +27,17 @@ const Contact = () => {
       <Formik
         initialValues={{ name: "", email: "", message: "" }}
         validationSchema={validationSchema}
-        onSubmit={(values, { setSubmitting, resetForm, setStatus }) => {
-          handleBackedSubmition(values);
-          resetForm();
-          setStatus("Recivied, We will get back to you soon!");
-          setSubmitting(false);
-          setTimeout(() => {
-            setStatus("");
-          }, 3000);
+        onSubmit={async (values, { resetForm, setStatus }) => {
+          setStatus(undefined);
+          const sent = await send(values).then(
+            (result) => result.response?.ok === true,
+            () => false
+          );
+          if (sent) resetForm();
+          setStatus(sent ? "sent" : "failed"); // after resetForm, which clears status
         }}
       >
-        {({ status }) => (
+        {({ status, isSubmitting }) => (
           <Form className="contact-form">
             <div>
               <label htmlFor="name"> Name </label>
@@ -74,7 +74,7 @@ const Contact = () => {
               <Field
                 as="textarea"
                 name="message"
-                placeholder="ex: Let is connect!"
+                placeholder="ex: Let's connect!"
               />
               <ErrorMessage
                 name="message"
@@ -82,8 +82,18 @@ const Contact = () => {
                 className="erro-message"
               />
             </div>
-            <button type="submit">Submit</button>
-            {status && <p className="sucess-submition">{status}</p>}
+            <button type="submit" disabled={isSubmitting}>
+              {isSubmitting ? "Sending..." : "Submit"}
+            </button>
+            <p className="sucess-submition" role="status">
+              {status === "sent" && "Message received. I will get back to you soon."}
+              {status === "failed" && (
+                <>
+                  Your message was not sent. Please email me at{" "}
+                  <a href="mailto:abdulrzakalsssouki@gmail.com">abdulrzakalsssouki@gmail.com</a>.
+                </>
+              )}
+            </p>
           </Form>
         )}
       </Formik>
