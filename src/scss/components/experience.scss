@@ -1,19 +1,12 @@
-@use "../utlties/mixins" as MX;
-@use "../utlties/screens" as SC;
-
-.experience-co {
-  position: relative;
-  @include MX.section-panding;
-  h2 {
-    @include MX.heading;
-  }
-  .experience-card {
-    @include MX.flex-center;
-    gap: 50px;
-  }
-  @media screen and (max-width: SC.$tablet) {
-    .experience-card {
-      flex-direction: column;
-    }
-  }
-}
+.experience-co { max-width: 820px; margin: 0 auto; padding: 120px 24px; }
+.experience-co h2 { color: #00ffff; text-align: center; letter-spacing: 2px; font-size: 35px; padding: 30px; }
+.timeline > li { position: relative; padding: 0 0 48px 32px; border-left: 2px solid #333331; }
+.timeline > li:last-child { padding-bottom: 0; border-left-color: transparent; }
+.timeline > li::before { content: ""; position: absolute; left: -7px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: #00ffff; }
+.timeline-date { color: #00ffff; font-size: 14px; letter-spacing: 1px; }
+.timeline h3 { color: #ffffff; font-size: 21px; margin: 6px 0 2px; }
+.timeline h3 span { color: #00ffff; }
+.timeline-place { color: #9a9a96; font-size: 14px; }
+.timeline ul { margin-top: 16px; display: grid; gap: 12px; }
+.timeline ul li { color: #c9c9c6; font-weight: 300; line-height: 1.7; }
+.timeline ul strong { color: #ffffff; font-weight: 500; }

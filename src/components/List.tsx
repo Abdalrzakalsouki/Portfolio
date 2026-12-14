@@ -41,10 +41,10 @@ function List() {
           <a href="#projects">Projects</a>
         </li>
         <li>
-          <a href="#education">Education</a>
+          <a href="#experience">Experience</a>
         </li>
         <li>
-          <a href="#experience">Experience</a>
+          <a href="#education">Education</a>
         </li>
         <li>
           <a href="#contact">Contact</a>

@@ -14,8 +14,8 @@ function Home() {
       <Landing />
       <Skills />
       <Projects />
-      <Education />
       <Experience />
+      <Education />
       <Contact />
       <Social />
       <Footer />

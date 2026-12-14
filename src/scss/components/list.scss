@@ -47,7 +47,7 @@
   transition: opacity 0.3s ease-in-out, height 0.3s ease-in-out;
   cursor: pointer;
 }
-.hide {
+.hide {visibility:hidden;
   opacity: 0;
   height: 0;
   transition: opacity 0.3s ease-in-out, height 0.3s ease-in-out;

@@ -1,36 +1,43 @@
 {
   "experience": [
     {
-      "title": "Software Engineer, Frontend and Mobile",
+      "title": "Software Engineer (Frontend & Mobile)",
       "company": "Valtes",
-      "date": "September 2023 - Present",
-      "description": [
-        "Built the full frontend of De Mantelzorg App, a cross-platform app for informal caregivers (40+ screens; React Native, Expo, TypeScript), live on both app stores with 10+ municipality and care-organisation partners such as Almere, Emmen and Assen. Winner of the Audience Award, Nationale Zorginnovatieprijs 2024 (awarded to Valtes)",
-        "Worked on all 20+ releases since December 2025 in a two-developer team using sprints, daily standups, Jira, code reviews and CI/CD",
-        "Built the full frontend of Buurtalarm, a community alarm app live on both stores, with push notifications, alerts to nearby residents and map directions",
-        "Customised a Next.js dashboard template as part of a team, working on events and articles management connected to a Strapi CMS, so municipalities can manage their content and branding",
-        "Designed the UI in Figma and built it for older users: high-contrast colours, WCAG 2.1 guidelines and testing with screen readers",
-        "Wrote unit tests (Jest) and end-to-end tests with Playwright (web) and Maestro (mobile); managed app state with Redux, Zustand and TanStack Query",
-        "Contributed to 4 further mobile apps and 3 web projects (UI components, UX improvements, bug fixes)",
-        "Used AI coding tools (Claude, Cursor, ChatGPT) to speed up development, and reviewed and tested all generated code before release"
+      "date": "Sep 2023 - Jan 2027",
+      "place": "Assen, Netherlands (hybrid) · AI-driven healthcare startup",
+      "points": [
+        {
+          "heading": "Product delivery",
+          "text": "Took the frontend of De Mantelzorg App from Figma to production across 40+ screens and 50 iOS and Android store builds, for 10+ Dutch municipalities and care organisations: 7,400+ active users, 10,000+ Google Play downloads and a 5.0 Google Play rating."
+        },
+        {
+          "heading": "New products",
+          "text": "Delivered the frontend of Buurtalarm, a community safety app with proximity alerts, push notifications and map navigation."
+        },
+        {
+          "heading": "Product judgement and accessibility",
+          "text": "Contributed to technology and UX decisions and designed for older adults with high-contrast themes and screen-reader testing. Valtes won the 2024 National Healthcare Innovation Audience Award."
+        },
+        {
+          "heading": "AI-enabled engineering",
+          "text": "Adopted Cursor, Claude Code and OpenAI Codex as the team moved towards agentic coding, within existing testing, version control and continuous delivery practices."
+        },
+        {
+          "heading": "Cross-stack delivery",
+          "text": "Built Next.js and Strapi CMS features, including server-side logic, so municipalities manage their own events, articles and branding. Worked in a three-developer monorepo with Jest, Playwright, Maestro and PostHog."
+        }
       ]
     },
     {
-      "title": "Self-study and Personal Projects",
-      "company": "Frontend development",
-      "date": "January 2022 - January 2023",
-      "description": [
-        "Learned Next.js and other modern web technologies through self-study and built personal projects"
-      ]
-    },
-    {
-      "title": "Frontend Developer (Part-time)",
+      "title": "Frontend Developer (part-time)",
       "company": "Shopvibes",
-      "date": "October 2021 - December 2021",
-      "description": [
-        "Developed new features in React.js and fixed existing bugs in a production codebase",
-        "Migrated parts of the codebase from JavaScript to TypeScript",
-        "Improved the UI with Figma, CSS and Material UI, and worked with the team through GitHub pull requests"
+      "date": "Oct - Dec 2021",
+      "place": "Remote",
+      "points": [
+        {
+          "heading": "",
+          "text": "Delivered production React features, fixed defects and contributed to a TypeScript migration through pull requests."
+        }
       ]
     }
   ]
