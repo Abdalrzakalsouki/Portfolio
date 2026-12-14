@@ -1,40 +1,39 @@
 import "../css/landing.css";
-import { useState, useRef } from "react";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faPowerOff } from "@fortawesome/free-solid-svg-icons";
-import useAnimation from "../useAnimation";
+import mantelzorg from "../assets/hero-mantelzorg.webp";
+import kindnu from "../assets/hero-kindnu.webp";
+import buurtalarm from "../assets/hero-buurtalarm.webp";
+
+const facts = [
+  ["7,400+", "active users of De Mantelzorg App"],
+  ["2024", "healthcare innovation audience award, won by Valtes"],
+  ["2 apps", "live on the App Store and Google Play"],
+];
+
 function Landing() {
-  const [isOn, setIsOn] = useState<Boolean>(false);
-  const sectionRef = useRef<HTMLDivElement>(null);
-  useAnimation(sectionRef);
-  const handleIsOn = () => {
-    setIsOn(true);
-    setTimeout(() => {
-      setIsOn(false);
-    }, 8000);
-  };
-  const handleContactNavgation = () => {
-    const contactSection = document.getElementById("contact");
-    contactSection?.scrollIntoView();
-  };
   return (
-    <div ref={sectionRef}>
-      <div className="conatiner-la">
-        <button onClick={handleIsOn} aria-label="search">
-          <FontAwesomeIcon icon={faPowerOff} />
-        </button>
-        <h5>Hi, I am</h5>
+    <div className="hero">
+      <div className="hero-text">
+        <p className="hero-hello">Hi, I am</p>
         <h1>Abdulrazzak Alsssouki</h1>
         <h2>Product Software Engineer</h2>
-        <div
-          className={`animation-style square-1 ${isOn ? "animation" : ""}`}
-        ></div>
-        <div
-          className={`animation-style square-2 ${isOn ? "animation" : ""}`}
-        ></div>
+        <p className="hero-line">I build mobile and web products from concept to production.</p>
+        <ul className="hero-facts">
+          {facts.map(([value, label]) => (
+            <li key={value}>
+              <strong>{value}</strong>
+              <span>{label}</span>
+            </li>
+          ))}
+        </ul>
+        <div className="hero-actions">
+          <a className="primary" href="#projects">See my work</a>
+          <a href="#contact">Contact me</a>
+        </div>
       </div>
-      <div className="container-btn">
-        <button onClick={handleContactNavgation}>Contact me</button>
+      <div className="hero-screens">
+        <img src={buurtalarm} alt="Buurtalarm app screen" />
+        <img src={mantelzorg} alt="De Mantelzorg App screen" />
+        <img src={kindnu} alt="Kindnu app screen" />
       </div>
     </div>
   );
