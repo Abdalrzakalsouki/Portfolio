@@ -1,54 +1,70 @@
 import "../css/skills.css";
-import Card from "../components/Card";
-import { v4 as uuidv4 } from "uuid";
+import claudeCode from "../assets/logos/claude-code.svg";
+import cursor from "../assets/logos/cursor.svg";
+import codex from "../assets/logos/codex.svg";
 import useAnimation from "../useAnimation";
 import { useRef } from "react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-  faReact,
-  faJs,
-  faBootstrap,
-  faHtml5,
-  faCss3,
-  faSass,
-  faGit,
-  faGithub,
-  faNodeJs,
-  faFigma,
-  faDocker,
-} from "@fortawesome/free-brands-svg-icons";
-import {
-  faT,
-  faDatabase,
-  faCodeBranch,
-  faCode,
   faMobileScreen,
+  faDatabase,
   faUniversalAccess,
-  faVial,
+  faWandMagicSparkles,
+  faT,
   faLayerGroup,
-  faBoxesStacked,
+  faBolt,
+  faVial,
 } from "@fortawesome/free-solid-svg-icons";
+import { faReact, faNodeJs, faDocker, faFigma, faGitAlt } from "@fortawesome/free-brands-svg-icons";
 
-const data = [
-  { icon: faReact, title: "React", text: "Reusable UIs" },
-  { icon: faMobileScreen, title: "React Native & Expo", text: "iOS and Android apps" },
-  { icon: faLayerGroup, title: "Next.js", text: "Web apps and dashboards" },
-  { icon: faT, title: "TypeScript", text: "Check types" },
-  { icon: faJs, title: "JavaScript", text: "Logic" },
-  { icon: faBoxesStacked, title: "State management", text: "Redux, Zustand, TanStack Query" },
-  { icon: faNodeJs, title: "Node.js", text: "Express and Socket.IO" },
-  { icon: faDatabase, title: "Supabase", text: "Postgres, Auth, RLS" },
-  { icon: faUniversalAccess, title: "Accessibility", text: "WCAG 2.1, screen readers" },
-  { icon: faVial, title: "Testing", text: "Jest, Playwright, Maestro" },
-  { icon: faFigma, title: "Figma", text: "Design to code" },
-  { icon: faDocker, title: "Docker & CI/CD", text: "GitHub Actions, Gitea" },
-  { icon: faSass, title: "SCSS", text: "Advanced style" },
-  { icon: faCss3, title: "CSS", text: "Style" },
-  { icon: faHtml5, title: "HTML", text: "Structure" },
-  { icon: faBootstrap, title: "Bootstrap", text: "Style faster" },
-  { icon: faGithub, title: "GitHub", text: "Host and review" },
-  { icon: faGit, title: "Git", text: "Version control" },
-  { icon: faCode, title: "REST APIs", text: "Connection" },
-  { icon: faCodeBranch, title: "Algorithms & data structures", text: "Planning" },
+const groups = [
+  {
+    icon: faMobileScreen,
+    title: "Mobile & web",
+    proof: "De Mantelzorg App, Buurtalarm and municipal dashboards",
+    main: [
+      [faMobileScreen, "React Native"],
+      [faReact, "React"],
+      [faLayerGroup, "Next.js"],
+      [faT, "TypeScript"],
+    ] as const,
+    skills: ["Expo", "JavaScript", "Redux", "Zustand", "TanStack Query", "Vue", "HTML", "CSS", "SCSS", "Bootstrap", "Material UI", "GSAP"],
+  },
+  {
+    icon: faDatabase,
+    title: "Backend & data",
+    proof: "Kindnu, Slotly and the Valtes CMS",
+    main: [
+      [faNodeJs, "Node.js"],
+      [faDatabase, "PostgreSQL"],
+      [faBolt, "Supabase"],
+      [faDocker, "Docker"],
+    ] as const,
+    skills: ["NestJS", "Express", "REST APIs", "Socket.IO", "Strapi", "MongoDB", "Row-level security", "Drizzle", "C#", "ASP.NET Core"],
+  },
+  {
+    icon: faUniversalAccess,
+    title: "Product & quality",
+    proof: "Built for older adults, tested before release",
+    main: [
+      [faFigma, "Figma"],
+      [faUniversalAccess, "Accessibility"],
+      [faVial, "Testing"],
+      [faGitAlt, "Git"],
+    ] as const,
+    skills: ["UX", "WCAG 2.1", "Screen readers", "Jest", "Playwright", "Maestro", "pgTAP", "PostHog", "CI/CD", "GitHub Actions", "App Store releases", "Google Play releases", "Jira", "Code review"],
+  },
+  {
+    icon: faWandMagicSparkles,
+    title: "AI-assisted development",
+    proof: "Daily at Valtes and on Kindnu",
+    main: [
+      [claudeCode, "Claude Code"],
+      [cursor, "Cursor"],
+      [codex, "OpenAI Codex"],
+    ] as const,
+    skills: ["Agentic coding", "AI code review", "MCP servers"],
+  },
 ];
 
 function Skills() {
@@ -57,17 +73,29 @@ function Skills() {
   return (
     <div className="conatiner-sk" id="skills" ref={sectionRef}>
       <h2>Skills</h2>
-      <div className="container-ca">
-        {data.map((cardData) => {
-          return (
-            <Card
-              key={uuidv4()}
-              icon={cardData.icon}
-              title={cardData.title}
-              text={cardData.text}
-            />
-          );
-        })}
+      <div className="skill-groups">
+        {groups.map((group) => (
+          <section className="skill-group" key={group.title}>
+            <h3>
+              <FontAwesomeIcon icon={group.icon} />
+              {group.title}
+            </h3>
+            <p>{group.proof}</p>
+            <ul className="skill-main">
+              {group.main.map(([icon, name]) => (
+                <li key={name}>
+                  {typeof icon === "string" ? <img src={icon} alt="" /> : <FontAwesomeIcon icon={icon} />}
+                  {name}
+                </li>
+              ))}
+            </ul>
+            <ul className="skill-rest">
+              {group.skills.map((skill) => (
+                <li key={skill}>{skill}</li>
+              ))}
+            </ul>
+          </section>
+        ))}
       </div>
     </div>
   );

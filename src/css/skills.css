@@ -1,1 +1,17 @@
-.conatiner-sk{padding-top:120px;padding-bottom:120px;margin-left:auto;margin-right:auto}.conatiner-sk h2{color:#00ffff;text-align:center;letter-spacing:2px;font-size:35px;font-weight:bold;padding:30px}.conatiner-sk .container-ca{display:-ms-grid;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));grid-gap:30px 30px;place-items:center}@media (max-width:600px){.container-ca{-ms-grid-columns:unset;grid-template-columns:unset}}
+.conatiner-sk { max-width: 1100px; margin: 0 auto; padding: 120px 24px; }
+.conatiner-sk h2 { color: #00ffff; text-align: center; letter-spacing: 2px; font-size: 35px; padding: 30px; }
+.skill-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 24px; }
+.skill-group { padding: 28px; border: 1px solid #333331; border-radius: 16px; background: linear-gradient(160deg, #00ffff14, #20201f 45%); transition: transform 0.2s ease, border-color 0.2s ease; }
+.skill-group:hover { transform: translateY(-6px); border-color: #00ffff; }
+.skill-group h3 { display: flex; align-items: center; gap: 12px; color: #ffffff; font-size: 22px; }
+.skill-group h3 svg { color: #00ffff; }
+.skill-group p { color: #9a9a96; font-weight: 300; margin-top: 4px; }
+.skill-main { display: flex; justify-content: space-around; gap: 8px; margin: 28px 0 24px; }
+.skill-main li { display: flex; flex: 1; flex-direction: column; align-items: center; gap: 10px; color: #ffffff; text-align: center; }
+.skill-main svg { color: #00ffff; font-size: 44px; height: 44px; transition: transform 0.2s ease; }
+.skill-main img { width: 44px; height: 44px; transition: transform 0.2s ease; }
+.skill-main li:hover svg, .skill-main li:hover img { transform: scale(1.2); }
+.skill-rest { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; padding-top: 20px; border-top: 1px solid #333331; }
+.skill-rest li { color: #e6e6e3; border: 1px solid #3d3d3b; border-radius: 99px; padding: 4px 14px; font-size: 14px; }
+.skill-group:hover .skill-rest li { border-color: #00ffff66; }
+@media (prefers-reduced-motion: reduce) { .skill-group, .skill-main svg, .skill-main img { transition: none; } .skill-group:hover { transform: none; } }
