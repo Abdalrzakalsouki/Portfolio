@@ -4,7 +4,7 @@ My personal site: experience, projects and contact form.
 
 **Live:** https://abdulrazzakalsssouki.vercel.app
 
-![Portfolio preview](./public/Abdulrazzak%20Alsssouki%20-%20portfolio.gif)
+![Portfolio preview](./public/preview.jpg)
 
 ## Stack
 
