@@ -13,120 +13,28 @@
       "url": ""
     },
     {
-      "title": "Pledge (in progress)",
-      "description": "Accountability app: set goals, donate to charity if you miss them",
-      "tools": "React Native, Expo, TypeScript, Supabase",
-      "url": ""
+      "title": "Kindnu (in internal testing)",
+      "description": "Accountability app: set a goal and pledge a charity donation if you miss it",
+      "tools": "React Native, Expo, TypeScript, Supabase, PostgreSQL",
+      "url": "https://nuwah.nl/en/kindnu/"
+    },
+    {
+      "title": "Slotly (in progress)",
+      "description": "Booking platform API, a backend learning project",
+      "tools": "NestJS, TypeScript, PostgreSQL, Docker",
+      "url": "https://github.com/Abdalrzakalsouki/Slotly"
     },
     {
       "title": "UTrack",
-      "description": "IP Geolocation Application",
-      "tools": "Nextjs13, Typescript, RestAPI, SCSS",
+      "description": "IP geolocation application",
+      "tools": "Next.js 13, TypeScript, REST API, SCSS",
       "url": "https://u-track.vercel.app/home"
     },
     {
       "title": "Speak",
-      "description": "Real Time Chat Application",
-      "tools": "Node.js, Express.js, Socekt.io, CSS3",
+      "description": "Real-time chat application",
+      "tools": "Node.js, Express.js, Socket.io, CSS3",
       "url": "https://speak-two.vercel.app"
-    },
-    {
-      "title": "Kasper",
-      "description": "Website Template",
-      "tools": "HTML5, CSS3, JS",
-      "url": "https://kasper.onrender.com"
-    },
-    {
-      "title": "Elzero",
-      "description": "Website Template",
-      "tools": "HTML5, CSS3, JS",
-      "url": "https://elzero-template.onrender.com"
-    },
-    {
-      "title": "Generate App",
-      "description": "Adive Generation Application",
-      "tools": "RestAPI, JS, HTML5, CSS3",
-      "url": "https://abdalrzakalsouki.github.io/Advice-generator-app"
-    },
-    {
-      "title": "Music Festival",
-      "description": "Website Template (Own Design)",
-      "tools": "Figma, HTML5, CSS3, JS",
-      "url": "https://music-website-omo9.onrender.com"
-    }
-  ],
-  "sideProjects": [
-    {
-      "title": "Leon",
-      "description": "Website Template",
-      "tools": "HTML5, SCSS",
-      "url": "https://leon-template.onrender.com"
-    },
-    {
-      "title": "Todo",
-      "description": "Todo App",
-      "tools": "React, CSS3",
-      "url": "https://todo-sigma-virid.vercel.app"
-    },
-    {
-      "title": "Reactor",
-      "description": "CRUD App",
-      "tools": " React, react router, rest api, json server",
-      "url": "https://github.com/Abdalrzakalsouki/Reactor"
-    },
-    {
-      "title": "NFT",
-      "description": "Card Design",
-      "tools": " HTML5, SCSS",
-      "url": "https://nft-preview-card-component-5bde.onrender.com"
-    },
-    {
-      "title": "Social Form",
-      "description": "Section Design",
-      "tools": " HTML5, CSS3",
-      "url": "https://social-media-form.onrender.com"
-    },
-    {
-      "title": "VUE Weather",
-      "description": "Real Time Weather Application",
-      "tools": "Vue, JS, HTML5, CSS3",
-      "url": "https://vue-weather-application-62b4e.web.app"
-    },
-    {
-      "title": "Ping Page",
-      "description": "Page Design",
-      "tools": " HTML5, CSS3, JS",
-      "url": "https://ping-coming-soon-page.onrender.com"
-    },
-    {
-      "title": "Tasks",
-      "description": "Rest API",
-      "tools": "Node.js, Express.js",
-      "url": "https://github.com/Abdalrzakalsouki/TasksAPI"
-    },
-    {
-      "title": "Interactive Reating",
-      "description": "Rating Component Design",
-      "tools": "HTML5, CSS3, JS",
-      "url": "https://interactive-rating-component-lc9f.onrender.com"
-    },
-    {
-      "title": "User Card",
-      "description": "Card Design",
-      "tools": "CSS3",
-      "url": "https://usercard-7wmn.onrender.com"
-    },
-    {
-      "title": "Camel Temp",
-      "description": "Real Time Weather app",
-      "tools": " Node.js, CSS3",
-      "url": ""
-    },
-    {
-      "title": "Writer",
-      "description": "Website Template",
-      "tools": "HTML5, CSS3, Booststrap5, JS",
-      "url": "https://writer-website.onrender.com"
     }
   ]
 }

@@ -1,57 +1,20 @@
-# Project Title
+# Portfolio
 
-PORTFOLIO
+My personal site: experience, projects and contact form.
 
-## Project Description
+**Live:** https://abdulrazzakalsssouki.vercel.app
 
-Protfolio built with React.js
+![Portfolio preview](./public/Abdulrazzak%20Alsssouki%20-%20portfolio.gif)
 
-## Table of Contents
+## Stack
 
-- [Installation](#installation)
-- [Usage](#usage)
-- [URL](#url)
-- [Technologies](#technologies)
-- [Development](#development)
-- [Author](#author)
+React 18, TypeScript, Vite, SCSS, GSAP, Formik, Yup and Formspree.
 
-## Installation
+## Run it locally
 
-1- Clone the repository:
-git clone https://github.com/Abdalrzakalsouki/UTrack.git
-
-2- Navigate to project directory:
-cd profilio
-
-3- Install dependencies:
+```bash
+git clone https://github.com/Abdalrzakalsouki/Portfolio.git
+cd Portfolio
 npm install
-
-4- Run the project:
 npm run dev
-
-## Usage
-
-![Protfolio](./public/Abdulrazzak%20Alsssouki%20-%20portfolio.gif)
-
-## url
-
-Live Site URL: (https://abdulrazzakalsssouki.vercel.app)
-
-## Technologies
-
-- Reactjs 18
-- TypeScript
-- SCSS, CSS
-- Gsap
-- Formik and Yup
-- Formspree
-
-## Development
-
-Continuing Development:
-
-- Style the mouse cursor
-
-## author
-
-- LinkedIn - [@abdulrazzakalsssouki](https://www.linkedin.com/in/abdulrazzakalsssouki)
+```
