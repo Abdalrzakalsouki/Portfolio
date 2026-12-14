@@ -4,3 +4,7 @@ footer {
   text-align: center;
   padding: 20px;
 }
+
+.to-top { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; margin: 0 auto 16px; border: 2px solid #00ffff; border-radius: 50%; color: #00ffff; transition: transform 0.15s ease; }
+.to-top:hover, .to-top:focus-visible { color: #181817; background: #00ffff; transform: translateY(-3px); }
+.to-top:active { transform: scale(0.95); }

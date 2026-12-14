@@ -18,3 +18,8 @@ div { position: relative; }
 .hero-screens img:nth-child(3) { transform: rotate(7deg) translateX(-14%); }
 @media (max-width: 900px) { .hero { grid-template-columns: 1fr; text-align: center; } .hero-actions { justify-content: center; } .hero-facts li { border-left: 0; border-top: 2px solid #00ffff; padding: 8px 0 0; } }
 @media (max-width: 480px) { .hero-facts { grid-template-columns: 1fr; } }
+
+.hero-actions a { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+.hero-actions a:hover, .hero-actions a:focus-visible { transform: translateY(-3px); box-shadow: 0 6px 20px #00ffff66; }
+.hero-actions a:active { transform: scale(0.95); box-shadow: none; }
+@media (prefers-reduced-motion: reduce) { .hero-actions a { transition: none; } }
