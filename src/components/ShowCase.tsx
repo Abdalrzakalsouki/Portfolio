@@ -1,30 +1,35 @@
-import React from "react";
 import "../css/showCase.css";
 
 interface ShowCaseData {
-  ImgSrc?: string;
+  imgSrc: string;
   title: string;
-  descriptipon: string;
+  description: string;
   tools: string;
-  url: string;
+  links: { label: string; url: string }[];
 }
 
-const ShowCase = React.memo(
-  ({ ImgSrc, title, descriptipon, tools, url }: ShowCaseData) => {
-    const handleProject = () => {
-      if (url) window.open(url, "_blank");
-    };
-    return (
-      <div className="container-sc">
-        <div onClick={handleProject}>
-          <h3>{title}</h3>
-          {ImgSrc && <img src={ImgSrc} alt={`${title} preview`} />}
-          <p>{descriptipon}</p>
-          <p>{tools}</p>
+function ShowCase({ imgSrc, title, description, tools, links }: ShowCaseData) {
+  return (
+    <article className="project-card">
+      <img src={imgSrc} alt={`${title} preview`} width={800} height={500} loading="lazy" />
+      <div className="project-body">
+        <h3>{title}</h3>
+        <p>{description}</p>
+        <ul className="project-tools">
+          {tools.split(", ").map((tool) => (
+            <li key={tool}>{tool}</li>
+          ))}
+        </ul>
+        <div className="project-links">
+          {links.map((link) => (
+            <a key={link.url} href={link.url} target="_blank" rel="noreferrer" aria-label={`${title}: ${link.label}`}>
+              {link.label}
+            </a>
+          ))}
         </div>
       </div>
-    );
-  }
-);
+    </article>
+  );
+}
 
 export default ShowCase;

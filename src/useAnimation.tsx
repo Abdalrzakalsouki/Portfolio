@@ -18,8 +18,7 @@ const useAnimation = (rootRef: React.RefObject<HTMLDivElement>) => {
           {
             opacity: 1,
             y: -60,
-            duration: 3,
-            delay: 0.3,
+            duration: 0.5,
             ease: "power3.out",
             scrollTrigger: {
               trigger: element,

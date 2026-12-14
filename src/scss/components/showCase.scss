@@ -1,68 +1,12 @@
-@use "../utlties/colors" as CO;
-@use "../utlties/mixins" as MX;
-@use "../utlties/screens" as SC;
-
-.container-sc {
-  cursor: pointer;
-  padding: 50px;
-  margin: auto;
-  div {
-    position: relative;
-    img {
-      display: block;
-      margin: auto;
-      width: 400px;
-      height: 250px;
-      filter: grayscale(80%);
-      transition: filter 500ms linear, transform 0.3s ease;
-      object-fit: cover;
-      &:hover {
-        filter: grayscale(0);
-        transform: scale(1.1);
-        box-shadow: 0 0 40px 0 #00ffff;
-      }
-    }
-    h3 {
-      text-align: center;
-      padding: 10px;
-      color: white;
-      font-size: 20px;
-      margin-bottom: 10px;
-    }
-    p {
-      display: block;
-      text-align: center;
-      &:first-of-type {
-        color: CO.$secondry-color;
-        margin-top: 20px;
-      }
-      &:last-of-type {
-        color: CO.$primary-color;
-        margin-top: 10px;
-        word-spacing: 10px;
-      }
-    }
-  }
-}
-
-@media (max-width: SC.$tablet) {
-  .container-sc {
-    div {
-      img {
-        max-width: 300px;
-        height: 200px;
-      }
-    }
-  }
-}
-
-@media (max-width: SC.$phone) {
-  .container-sc {
-    div {
-      img {
-        max-width: 200px;
-        height: 150px;
-      }
-    }
-  }
-}
+.project-card { display: flex; flex-direction: column; overflow: hidden; background: #20201f; border: 1px solid #333331; border-radius: 16px; transition: transform 0.2s ease, border-color 0.2s ease; }
+.project-card:hover, .project-card:focus-within { transform: translateY(-6px); border-color: #00ffff; }
+.project-card img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; }
+.project-body { display: flex; flex: 1; flex-direction: column; gap: 14px; padding: 22px; }
+.project-body h3 { color: #ffffff; font-size: 20px; }
+.project-body p { color: #c9c9c6; font-weight: 300; line-height: 1.6; }
+.project-tools { display: flex; flex-wrap: wrap; gap: 8px; }
+.project-tools li { color: #00ffff; border: 1px solid #00ffff55; border-radius: 99px; padding: 2px 10px; font-size: 13px; }
+.project-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 6px; }
+.project-links a { color: #00ffff; border: 2px solid #00ffff; border-radius: 6px; padding: 6px 14px; font-size: 14px; }
+.project-links a:hover, .project-links a:focus-visible { color: #181817; background: #00ffff; }
+@media (prefers-reduced-motion: reduce) { .project-card { transition: none; } .project-card:hover { transform: none; } }

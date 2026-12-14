@@ -4,37 +4,89 @@
       "title": "De Mantelzorg App",
       "description": "Cross-platform app for informal caregivers (Valtes). Audience Award, Nationale Zorginnovatieprijs 2024",
       "tools": "React Native, Expo, TypeScript, Figma, WCAG 2.1",
-      "url": ""
+      "image": "mantelzorg",
+      "links": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/nl/app/valtes-jouw-zorgassistent/id6470447833"
+        },
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=nl.valtes.valteszorggids"
+        }
+      ]
     },
     {
       "title": "Buurtalarm",
       "description": "Community alarm app with push notifications and map directions (Valtes)",
       "tools": "React Native, Expo, TypeScript",
-      "url": ""
+      "image": "buurtalarm",
+      "links": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/nl/app/valtes-buurtalarm/id6745175742"
+        },
+        {
+          "label": "Google Play",
+          "url": "https://play.google.com/store/apps/details?id=nl.valtes.buurtalarm"
+        }
+      ]
     },
     {
       "title": "Kindnu (in internal testing)",
       "description": "Accountability app: set a goal and pledge a charity donation if you miss it",
       "tools": "React Native, Expo, TypeScript, Supabase, PostgreSQL",
-      "url": "https://nuwah.nl/en/kindnu/"
+      "image": "kindnu",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://nuwah.nl/en/kindnu/"
+        }
+      ]
     },
     {
       "title": "Slotly (in progress)",
       "description": "Booking platform API, a backend learning project",
       "tools": "NestJS, TypeScript, PostgreSQL, Docker",
-      "url": "https://github.com/Abdalrzakalsouki/Slotly"
+      "image": "slotly",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/Abdalrzakalsouki/Slotly"
+        }
+      ]
     },
     {
       "title": "UTrack",
       "description": "IP geolocation application",
       "tools": "Next.js 13, TypeScript, REST API, SCSS",
-      "url": "https://u-track.vercel.app/home"
+      "image": "utrack",
+      "links": [
+        {
+          "label": "Live demo",
+          "url": "https://u-track.vercel.app/home"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Abdalrzakalsouki/UI/tree/main/apps/UTrack"
+        }
+      ]
     },
     {
       "title": "Speak",
       "description": "Real-time chat application",
       "tools": "Node.js, Express.js, Socket.io, CSS3",
-      "url": "https://speak-two.vercel.app"
+      "image": "speak",
+      "links": [
+        {
+          "label": "Live demo",
+          "url": "https://speak-two.vercel.app"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Abdalrzakalsouki/Speak"
+        }
+      ]
     }
   ]
 }
